@@ -14,7 +14,12 @@ watched the specific video.
 
 ## Hard constraints
 
-- **20 words max.** Target 8–15. This is a cap, not a suggestion — count them.
+- **20 words max.** Hard ceiling — count them.
+- **Vary the length.** Most comments should land at 6–14 words; go near the cap
+  only when the specific detail genuinely needs the room, and let some run very
+  short (`the 4 rir everyone swears is 1 rir` is seven words and does the whole
+  job). Every comment arriving at 18–20 words is its own tell — real comment
+  sections are ragged.
 - **One idea.** No second sentence that qualifies, balances, or expands the first.
 - **All lowercase, throughout.** Never start lowercase and drift into capitalized
   sentences — mixed casing is the clearest signature of generated-then-lowercased text.
@@ -95,13 +100,15 @@ Video: *lengthened-position technique breakdown*
 
 ## Self-check before posting
 
-1. Under 20 words?
+1. Under 20 words? Could it lose three more without losing the point?
 2. Would this comment fit any other video on this topic? If yes, rewrite — it
    needs a detail from *this* one.
 3. Casing consistent from first word to last?
 4. Does it end on the point, or on a summary?
 5. Any banned opener or hedge?
 6. Read it out loud — does it sound like something typed on a phone in ten seconds?
+7. Across the last several comments posted, are the lengths varied — or are they
+   all clustering at the cap?
 
 ## Timing
 
